@@ -1,0 +1,21 @@
+/* pismile Connexion : bouton « Se connecter avec pismile ». */
+.pismile-login { margin: 12px 0; }
+.pismile-login__bouton {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background: #0b0b0b;
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none !important;
+}
+.pismile-login__bouton:hover,
+.pismile-login__bouton:focus { background: #12a150; color: #fff; }
+.pismile-login__ou { margin: 14px 0 0; text-align: center; color: #646970; font-size: 13px; }
+.login form .pismile-login { clear: both; padding-top: 4px; }
+.pismile-login__profil { margin-top: 1.5em; }

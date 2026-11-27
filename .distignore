@@ -1,0 +1,7 @@
+./.git
+./.gitignore
+./.distignore
+./docs
+./README.md
+./build.sh
+./dist
